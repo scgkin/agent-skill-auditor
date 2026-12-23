@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-skill-auditor"
+version = "0.1.0"
+description = "Local, explainable static audit for AI agent skills and MCP configs. Zero dependencies."
+requires-python = ">=3.9"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+
+[project.scripts]
+agent-skill-auditor = "agent_skill_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
